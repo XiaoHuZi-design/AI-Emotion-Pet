@@ -1,0 +1,67 @@
+<!--pages/index/index.wxml - 首页结构-->
+<!--wxml 类似 HTML，用来写页面长什么样-->
+
+<view class="container">
+  <!-- 标题区域 -->
+  <view class="header">
+    <text class="title">AI情绪宠物</text>
+    <text class="subtitle">记录你的每一份心情</text>
+  </view>
+
+  <!-- 宠物展示区域 -->
+  <view class="pet-area" bindtap="onTapPet">
+    <view class="pet-avatar">{{petEmoji}}</view>
+    <text class="pet-name">{{petName}}</text>
+    <text class="pet-mood">当前状态：{{mood}}</text>
+  </view>
+
+  <!-- 宠物对话 -->
+  <view class="dialogue-box">
+    <text class="dialogue-text">{{greeting}}</text>
+  </view>
+
+  <!-- 情绪选择 -->
+  <view class="mood-selector">
+    <text class="mood-label">你现在的心情：</text>
+    <view class="mood-tags">
+      <view
+        class="mood-tag {{currentMood === item ? 'active' : ''}}"
+        wx:for="{{moodList}}"
+        wx:key="*this"
+        bindtap="onSelectMood"
+        data-mood="{{item}}"
+      >{{item}}</view>
+    </view>
+  </view>
+
+  <!-- 输入区域 -->
+  <view class="input-area">
+    <input
+      class="input-box"
+      placeholder="和小情绪说说话吧~"
+      value="{{inputText}}"
+      bindinput="onInput"
+      confirm-type="send"
+      bindconfirm="onSendMessage"
+    />
+    <button class="btn-send" bindtap="onSendMessage" loading="{{loading}}">发送</button>
+  </view>
+
+  <!-- 生成卡片按钮 -->
+  <view class="card-section">
+    <button class="btn-generate" bindtap="onGenerateCard" loading="{{generating}}">
+      生成今日心情卡片
+    </button>
+  </view>
+
+  <!-- AI生成的卡片展示 -->
+  <view class="card-preview" wx:if="{{cardImage}}">
+    <image class="card-image" src="{{cardImage}}" mode="aspectFit" bindtap="onPreviewCard"/>
+    <view class="card-actions">
+      <button class="btn-save" bindtap="onSaveCard">保存到相册</button>
+    </view>
+  </view>
+
+  <!-- 隐藏的 canvas，用于生成图片 -->
+  <canvas canvas-id="cardCanvas" style="width: 300px; height: 200px; position: fixed; left: -999px;"></canvas>
+</view>

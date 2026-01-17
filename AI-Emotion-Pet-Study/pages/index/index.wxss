@@ -1,0 +1,190 @@
+/* pages/index/index.wxss - 首页样式（二次元风格） */
+
+.container {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 30rpx;
+  padding-bottom: 180rpx;
+  background-color: #FFF0F5;
+}
+
+/* 标题区域 */
+.header {
+  text-align: center;
+  margin-bottom: 30rpx;
+}
+
+.title {
+  display: block;
+  font-size: 44rpx;
+  font-weight: bold;
+  color: #FF6B9D;
+}
+
+.subtitle {
+  display: block;
+  font-size: 24rpx;
+  color: #A855F7;
+  margin-top: 8rpx;
+}
+
+/* 宠物展示区域 */
+.pet-area {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background-color: #ffffff;
+  border-radius: 30rpx;
+  padding: 30rpx;
+  width: 90%;
+  box-shadow: 0 8rpx 40rpx rgba(255, 107, 157, 0.2);
+}
+
+.pet-avatar {
+  font-size: 140rpx;
+  margin-bottom: 10rpx;
+}
+
+.pet-name {
+  font-size: 36rpx;
+  font-weight: bold;
+  color: #FF6B9D;
+}
+
+.pet-mood {
+  font-size: 24rpx;
+  color: #A855F7;
+  margin-top: 8rpx;
+}
+
+/* 对话框 */
+.dialogue-box {
+  margin-top: 30rpx;
+  background-color: #FF6B9D;
+  border-radius: 24rpx;
+  padding: 24rpx 30rpx;
+  width: 90%;
+  box-sizing: border-box;
+  min-height: 80rpx;
+}
+
+.dialogue-text {
+  color: #fff;
+  font-size: 28rpx;
+  line-height: 1.6;
+}
+
+/* 情绪选择区域 */
+.mood-selector {
+  margin-top: 30rpx;
+  width: 90%;
+}
+
+.mood-label {
+  font-size: 26rpx;
+  color: #666;
+  margin-bottom: 16rpx;
+  display: block;
+}
+
+.mood-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16rpx;
+}
+
+.mood-tag {
+  padding: 12rpx 28rpx;
+  background-color: #fff;
+  border-radius: 30rpx;
+  font-size: 26rpx;
+  color: #666;
+  border: 2rpx solid #ddd;
+}
+
+.mood-tag.active {
+  background-color: #FF6B9D;
+  color: #fff;
+  border-color: #FF6B9D;
+}
+
+/* 输入区域 */
+.input-area {
+  margin-top: 30rpx;
+  width: 90%;
+  display: flex;
+  gap: 16rpx;
+}
+
+.input-box {
+  flex: 1;
+  height: 80rpx;
+  background-color: #fff;
+  border-radius: 40rpx;
+  padding: 0 30rpx;
+  font-size: 28rpx;
+  border: 2rpx solid #eee;
+}
+
+.btn-send {
+  width: 140rpx !important;
+  height: 80rpx;
+  line-height: 80rpx;
+  background-color: #FF6B9D !important;
+  color: #fff;
+  border-radius: 40rpx !important;
+  font-size: 28rpx;
+  padding: 0;
+}
+
+/* 生成卡片区域 */
+.card-section {
+  margin-top: 30rpx;
+  width: 90%;
+}
+
+.btn-generate {
+  width: 100% !important;
+  height: 88rpx;
+  line-height: 88rpx;
+  background: linear-gradient(135deg, #A855F7, #FF6B9D) !important;
+  color: #fff;
+  border-radius: 44rpx !important;
+  font-size: 30rpx;
+  font-weight: bold;
+  border: none;
+}
+
+/* 卡片预览区域 */
+.card-preview {
+  margin-top: 30rpx;
+  width: 90%;
+  background-color: #fff;
+  border-radius: 24rpx;
+  padding: 20rpx;
+  box-shadow: 0 8rpx 40rpx rgba(168, 85, 247, 0.2);
+}
+
+.card-image {
+  width: 100%;
+  height: 500rpx;
+  border-radius: 16rpx;
+}
+
+.card-actions {
+  margin-top: 20rpx;
+  display: flex;
+  justify-content: center;
+}
+
+.btn-save {
+  width: 60% !important;
+  height: 72rpx;
+  line-height: 72rpx;
+  background-color: #A855F7 !important;
+  color: #fff;
+  border-radius: 36rpx !important;
+  font-size: 28rpx;
+}

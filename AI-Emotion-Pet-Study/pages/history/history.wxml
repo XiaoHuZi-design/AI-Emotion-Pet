@@ -1,0 +1,39 @@
+<!--pages/history/history.wxml - 历史记录页-->
+
+<view class="container">
+  <view class="header">
+    <text class="title">心情日记</text>
+    <text class="subtitle">记录每一份小情绪</text>
+  </view>
+
+  <!-- 加载中 -->
+  <view class="loading-tip" wx:if="{{loading}}">
+    <text>加载中...</text>
+  </view>
+
+  <!-- 记录列表 -->
+  <view class="record-list" wx:if="{{!loading && records.length > 0}}">
+    <view class="record-item" wx:for="{{records}}" wx:key="_id">
+      <view class="record-header">
+        <text class="record-emoji">{{item.emoji}}</text>
+        <text class="record-mood">{{item.mood}}</text>
+        <text class="record-date">{{item.dateStr}}</text>
+      </view>
+      <view class="record-message">
+        <text class="label">我说：</text>
+        <text>{{item.message}}</text>
+      </view>
+      <view class="record-reply">
+        <text class="label">小情绪：</text>
+        <text>{{item.reply}}</text>
+      </view>
+    </view>
+  </view>
+
+  <!-- 空状态 -->
+  <view class="empty-tip" wx:if="{{!loading && records.length === 0}}">
+    <text class="empty-icon">📝</text>
+    <text>还没有记录哦~</text>
+    <text>快去和小情绪聊聊天吧！</text>
+  </view>
+</view>

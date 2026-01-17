@@ -1,0 +1,122 @@
+/* pages/history/history.wxss - 历史记录页样式 */
+
+.container {
+  min-height: 100vh;
+  padding: 40rpx;
+  padding-bottom: 120rpx;
+  background: linear-gradient(180deg, #FFF0F5 0%, #F8F0FF 100%);
+}
+
+.header {
+  text-align: center;
+  margin-bottom: 40rpx;
+}
+
+.title {
+  display: block;
+  font-size: 44rpx;
+  font-weight: bold;
+  color: #FF6B9D;
+}
+
+.subtitle {
+  display: block;
+  font-size: 26rpx;
+  color: #A855F7;
+  margin-top: 10rpx;
+}
+
+/* 加载提示 */
+.loading-tip {
+  text-align: center;
+  margin-top: 200rpx;
+  color: #A855F7;
+  font-size: 28rpx;
+}
+
+/* 记录列表 */
+.record-list {
+  display: flex;
+  flex-direction: column;
+  gap: 30rpx;
+}
+
+.record-item {
+  background: rgba(255, 255, 255, 0.95);
+  border-radius: 24rpx;
+  padding: 30rpx;
+  box-shadow: 0 4rpx 20rpx rgba(168, 85, 247, 0.1);
+  border-left: 8rpx solid #FF6B9D;
+}
+
+/* 记录头部：表情+情绪+时间 */
+.record-header {
+  display: flex;
+  align-items: center;
+  margin-bottom: 20rpx;
+  padding-bottom: 16rpx;
+  border-bottom: 1rpx solid #f0f0f0;
+}
+
+.record-emoji {
+  font-size: 48rpx;
+  margin-right: 16rpx;
+}
+
+.record-mood {
+  font-size: 32rpx;
+  font-weight: bold;
+  color: #FF6B9D;
+  flex: 1;
+}
+
+.record-date {
+  font-size: 24rpx;
+  color: #A855F7;
+}
+
+/* 用户消息 */
+.record-message {
+  font-size: 28rpx;
+  color: #333;
+  margin-bottom: 16rpx;
+  line-height: 1.6;
+}
+
+.record-message .label {
+  color: #FF6B9D;
+  font-weight: bold;
+}
+
+/* AI回复 */
+.record-reply {
+  font-size: 26rpx;
+  color: #666;
+  background: #FFF8FA;
+  padding: 16rpx;
+  border-radius: 12rpx;
+  line-height: 1.6;
+}
+
+.record-reply .label {
+  color: #A855F7;
+  font-weight: bold;
+}
+
+/* 空状态 */
+.empty-tip {
+  text-align: center;
+  margin-top: 200rpx;
+  color: #A855F7;
+  font-size: 28rpx;
+}
+
+.empty-tip text {
+  display: block;
+  margin-bottom: 16rpx;
+}
+
+.empty-icon {
+  font-size: 80rpx;
+  margin-bottom: 20rpx;
+}
